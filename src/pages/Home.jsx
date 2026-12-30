@@ -7,7 +7,7 @@ import ProjectModal from "../components/ProjectModal.jsx";
 import projects from "../data/projects.js";
 import Skills from "../components/Skills.jsx";
 import Experience from "../components/Experience.jsx";
-import About from "../components/About.jsx";
+import About from "../components/AboutTemp.jsx";
 import SocialLinks from "../components/SocialLinks.jsx";
 import BackToTop from "../components/BackToTop.jsx";
 import Education from "../components/Education.jsx";

@@ -7,7 +7,7 @@ import Experience from "../components/Experience.jsx";
 import Education from "../components/Education.jsx";
 import SocialLinks from "../components/SocialLinks.jsx";
 import BackToTop from "../components/BackToTop.jsx";
-import RecuriterAbout from "../components/RecuriterAbout.jsx";
+import RecuriterAbout from "../components/RecruiterAboutTemp.jsx";
 import projects from "../data/projects.js";
 import AnalyticsExperience from "../components/AnalyticsExperience.jsx";
 import RecruiterContact from "../components/RecruiterContact.jsx";
